@@ -1,12 +1,12 @@
-Computer Vision in Action: Image Processing with OpenCV and Python
+**Computer Vision in Action: Image Processing with OpenCV and Python**
 
-📌 Project Overview
+📌 **Project Overview**
 
 This Google Colab notebook demonstrates fundamental image processing operations using OpenCV (cv2), NumPy, Matplotlib, and Pillow in Python. 
 
 The notebook walks through data loading, preprocessing, visual analysis, and implementation of core computer vision operations using popular libraries.
 
-🧠 Objectives
+🧠 **Objectives**
 
 Understand fundamentals of computer vision
 
@@ -16,7 +16,7 @@ Apply image processing techniques
 
 Build a foundation for advanced CV tasks like object detection and face recognition
 
-🛠️ Technologies & Libraries Used
+🛠️ **Technologies & Libraries Used**
 
 Python
 
@@ -28,7 +28,7 @@ Matplotlib
 
 Jupyter Notebook
 
-📂 Project Structure
+📂 **Project Structure**
 Computer_Vision_In_Action.ipynb   # Main notebook with code and explanations
 README.md                         # Project documentation
 
@@ -44,7 +44,7 @@ Edge detection and filtering
 
 Visual comparison of original vs processed images
 
-▶️ How to Run the Project
+▶️ **How to Run the Project**
 
 Clone the repository:
 
@@ -63,17 +63,14 @@ jupyter notebook
 
 Run Computer_Vision_In_Action.ipynb
 
-📊 Sample Use Cases
+📊 **Sample Use Cases**
 
 Image preprocessing for ML models
 
 Learning computer vision fundamentals
 
-Academic projects and assignments
 
-Portfolio demonstration
-
-🚀 Future Enhancements
+🚀 **Future Enhancements**
 
 Face detection and recognition
 
@@ -83,7 +80,7 @@ Video processing
 
 Integration with ML/DL models
 
-👤 Author
+👤 **Author**
 
-Nadia Hafsa
+**Nadia Hafsa**
 Aspiring Data Analyst | Analytics & Computer Vision Enthusiast
