@@ -1,4 +1,5 @@
-Computer Vision in Action
+Computer Vision in Action: Image Processing with OpenCV and Python
+
 📌 Project Overview
 
 This Google Colab notebook demonstrates fundamental image processing operations using OpenCV (cv2), NumPy, Matplotlib, and Pillow in Python. 
